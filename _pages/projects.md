@@ -6,7 +6,7 @@ toc: true
 toc_label: "Projects"
 ---
 
-Lightweight software projects, algorithmic experiments, and open-source packages built and released on GitHub.
+About blank
 
 ## [Markov-K-means](https://github.com/busimm3318/Markov-K-means)
 
