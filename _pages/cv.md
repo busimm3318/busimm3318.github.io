@@ -6,7 +6,7 @@ toc: true
 toc_label: "Sections"
 ---
 
-> Update this page as needed. To link a downloadable PDF, place it at `/assets/cv.pdf`.
+> About Blank
 
 ## Education
 - **Inha University (2022- )** — Aerospace Engineering / Mathematics
