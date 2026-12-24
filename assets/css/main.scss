@@ -20,10 +20,37 @@ body {
   word-break: keep-all;
 }
 
-.page__content p,
-.page__content li {
+/* 1) 일반 본문 문단 (예: About Blank) */
+.page__content > p {
   line-height: 1.75;
-  font-size: 0.7rem !important;
+  font-size: 0.6rem;
+}
+
+/* 2) 최상위 불릿·번호 목록 (예: • Inha University..., • blank, • Markov-K-means...) */
+.page__content > ul:not(.news-list) > li,
+.page__content > ol > li {
+  line-height: 1.75;
+  font-size: 0.5rem;
+}
+
+/* 3) 목록 안에 빈 줄이 있어 <p>로 감싸진 경우도 목록 크기에 맞춤 */
+.page__content > ul:not(.news-list) > li > p,
+.page__content > ol > li > p {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+/* 4) 한 단계 더 들여쓴 하위 불릿 항목 */
+.page__content > ul:not(.news-list) li li,
+.page__content > ol li li {
+  font-size: 0.4rem;
+}
+
+/* 5) 본문 목록 안의 굵은 글씨도 목록 크기와 통일 */
+.page__content > ul:not(.news-list) strong,
+.page__content > ol strong {
+  font-size: inherit;
+}
 }
 
 /* MathJax display equations */
