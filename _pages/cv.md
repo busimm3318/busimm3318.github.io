@@ -12,10 +12,10 @@ toc_label: "Sections"
 - **Inha University (2022- )** — Aerospace Engineering / Mathematics
 
 ## Research Experience
-- 
+- blank
 
 ## Publications
-- 
+- blank
 
 ## Open-Source Projects
 - **[Markov-K-means](https://github.com/busimm3318/Markov-K-means)** — Early stopping for K-means via boundary label history ([PyPI](https://pypi.org/project/markov-kmeans/)).
