@@ -5,5 +5,5 @@ permalink: /notes/
 author_profile: true
 ---
 
-Paper reading notes \n
+Paper reading notes
 Browse by [Categories]({{ '/categories/' | relative_url }}) or [Tags]({{ '/tags/' | relative_url }}).
