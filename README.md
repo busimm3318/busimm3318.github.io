@@ -7,7 +7,7 @@
 
 1. **Projects (`/projects/`)**: 가볍게 제작·배포한 오픈소스 프로젝트 소개 (`Markov-K-means`, `BLURD-ToMATo` 등)
 2. **Notes (`/notes/`)**: 논문과 수학·공학 교재의 영문 정리 및 생각 기록
-3. **Publications (`/publications/`)**: 추후 투고·게재되는 논문 아카이브 및 BibTeX 관리
+3. **Publications (`/publications/`)**: 아카이브 및 BibTeX 관리
 
 ## 스킨 변경 방법
 
