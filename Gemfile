@@ -1,8 +1,6 @@
 source "https://rubygems.org"
 
-gem "github-pages", group: :jekyll_plugins
-gem "jekyll-include-cache", group: :jekyll_plugins
-gem "jekyll-remote-theme", group: :jekyll_plugins
+gem "github-pages", "~> 233", group: :jekyll_plugins
 
-# Required on Ruby 3.2+ for webrick / csv / base64 compatibility
+# Required on Ruby 3.2+ for local `bundle exec jekyll serve`
 gem "webrick", "~> 1.8"
