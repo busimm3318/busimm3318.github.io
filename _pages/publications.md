@@ -12,14 +12,14 @@ This page will archive future submitted manuscripts, preprints, and published pa
 
 *No submitted papers yet — coming soon.*
 
-## Example Format (Template)
+## Example Format
 
 {% capture bib_example %}
 @misc{shim2026example,
-  author = {Dongsu Shim},
-  title  = {Paper Title Placeholder},
-  year   = {2026},
-  note   = {Preprint (template entry)}
+  author = {test1},
+  title  = {test2},
+  year   = {0000},
+  note   = {test3}
 }
 {% endcapture %}
 
