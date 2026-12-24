@@ -5,16 +5,6 @@ permalink: /
 title: "About"
 ---
 
-I am **Dongsu Shim**, studying **Aerospace Engineering** and **Mathematics** at **Inha University**. I am also active in Prof. Jonghan Kim's research lab.
-
-This site serves three purposes:
-
-1. **[Projects]({{ '/projects/' | relative_url }})** — Showcasing lightweight tools, algorithms, and open-source repositories I build and release (such as [Markov-K-means](https://github.com/busimm3318/Markov-K-means) and [BLURD-ToMATo](https://github.com/busimm3318/BLURD-ToMATo)).
-2. **[Reading & Study Notes]({{ '/notes/' | relative_url }})** — Summarizing papers read in Prof. Jonghan Kim's lab along with mathematics and engineering textbooks, written in English to practice academic writing for research papers.
-3. **[Publications]({{ '/publications/' | relative_url }})** — Archiving future manuscripts, preprints, and submitted papers with code links and BibTeX entries.
-
----
-
 ## News
 
 <ul class="news-list">
