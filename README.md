@@ -9,14 +9,6 @@
 2. **Notes (`/notes/`)**: 논문과 수학·공학 교재의 영문 정리 및 생각 기록
 3. **Publications (`/publications/`)**: 아카이브 및 BibTeX 관리
 
-## 스킨 변경 방법
-
-`_config.yml`의 한 줄만 바꾸고 push 하면 즉시 반영됩니다:
-
-```yaml
-minimal_mistakes_skin: "air" # "default", "air", "aqua", "contrast", "dark", "dirt", "mint", "plum", "sunrise", "catppuccin_latte", "catppuccin_mocha"
-```
-
 ## 새 글 작성
 
 `_posts/YYYY-MM-DD-slug.md` 형식으로 작성하세요.
