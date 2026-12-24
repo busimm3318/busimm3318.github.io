@@ -257,30 +257,34 @@ mjx-container[display="true"] {
 
 /* 각 글/페이지 맨 위 큰 제목 */
 .page__title {
-  font-size: 1.65rem;
+  font-size: 1.00rem;
   line-height: 1.3;
 }
 
 /* 본문 마크다운 제목 (#, ##, ###, ####) */
 .page__content h1 {
-  font-size: 1.5rem;
+  font-size: 0.9rem;
 }
 
 .page__content h2 {
-  font-size: 1.3rem;
+  font-size: 0.9rem;
 }
 
 .page__content h3 {
-  font-size: 1.15rem;
+  font-size: 0.9rem;
 }
 
 .page__content h4 {
-  font-size: 1.02rem;
+  font-size: 0.9rem;
+}
+
+.page__content h5 {
+	font-size: 0.9ren;
 }
 
 /* 블로그 글 목록 / 최근 글 카드의 제목 */
 .archive__item-title {
-  font-size: 1.1rem;
+  font-size: 0.9rem;
 }
 
 /* 모바일 화면(가로 600px 이하)에서만 크기를 따로 줄이고 싶을 때 */
