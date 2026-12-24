@@ -23,14 +23,14 @@ body {
 /* 1) 일반 본문 문단 (예: About Blank) */
 .page__content > p {
   line-height: 1.75;
-  font-size: 0.6rem;
+  font-size: 0.6rem !important;
 }
 
 /* 2) 최상위 불릿·번호 목록 (예: • Inha University..., • blank, • Markov-K-means...) */
 .page__content > ul:not(.news-list) > li,
 .page__content > ol > li {
   line-height: 1.75;
-  font-size: 0.5rem;
+  font-size: 0.5rem !important;
 }
 
 /* 3) 목록 안에 빈 줄이 있어 <p>로 감싸진 경우도 목록 크기에 맞춤 */
@@ -43,7 +43,7 @@ body {
 /* 4) 한 단계 더 들여쓴 하위 불릿 항목 */
 .page__content > ul:not(.news-list) li li,
 .page__content > ol li li {
-  font-size: 0.4rem;
+  font-size: 0.4rem !important;
 }
 
 /* 5) 본문 목록 안의 굵은 글씨도 목록 크기와 통일 */
