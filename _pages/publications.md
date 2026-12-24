@@ -25,7 +25,7 @@ This page will archive future submitted manuscripts, preprints, and published pa
 
 <div class="pub-entry" style="opacity: 0.78;">
   <div class="pub-title">Paper Title Placeholder (Template Entry)</div>
-  <div class="pub-meta"><strong>Dongsu Shim</strong>, Co-authors · <em>Venue / arXiv, Year</em></div>
+  <div class="pub-meta"><strong>Author A</strong>, author/Co-author · <em>Venue / arxiv, Year</em></div>
   <p style="font-size:0.9em; margin:0.25rem 0;">Short 1–2 sentence abstract summarizing the problem, approach, and key contribution.</p>
   <div class="pub-badges">
     <a class="pub-badge" href="#">Paper</a>
