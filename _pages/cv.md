@@ -9,7 +9,7 @@ toc_label: "Sections"
 > Update this page as needed. To link a downloadable PDF, place it at `/assets/cv.pdf`.
 
 ## Education
-- **Inha University** — Aerospace Engineering / Mathematics
+- **Inha University (2022- )** — Aerospace Engineering / Mathematics
 
 ## Research Experience
 - 
