@@ -6,7 +6,7 @@ toc: true
 toc_label: "Sections"
 ---
 
-> About Blank
+About Blank
 
 ## Education
 - **Inha University (2022- )** — Aerospace Engineering / Mathematics
