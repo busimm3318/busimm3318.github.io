@@ -15,7 +15,7 @@ This page will archive future submitted manuscripts, preprints, and published pa
 ## Example Format
 
 {% capture bib_example %}
-@misc{shim2026example,
+@misc{test,
   author = {test1},
   title  = {test2},
   year   = {0000},
