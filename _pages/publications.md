@@ -6,11 +6,11 @@ toc: true
 toc_label: "Contents"
 ---
 
-about
+about blank
 
 ## Preprints & Manuscripts
 
-*test*
+blank
 
 ## Example Format
 
@@ -24,8 +24,8 @@ about
 {% endcapture %}
 
 <div class="pub-entry" style="opacity: 0.78;">
-  <div class="pub-title">Paper Title Placeholder (Template Entry)</div>
-  <div class="pub-meta"><strong>Author A</strong>, author/Co-author · <em>Venue / arxiv, Year</em></div>
+  <div class="pub-title">Paper Title Blank</div>
+  <div class="pub-meta"><strong>Author A</strong>, author/Co-author · <em>Venue / blank, Year</em></div>
   <p style="font-size:0.9em; margin:0.25rem 0;">Short 1–2 sentence abstract summarizing the problem, approach, and key contribution.</p>
   <div class="pub-badges">
     <a class="pub-badge" href="#">Paper</a>
