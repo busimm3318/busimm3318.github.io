@@ -10,7 +10,7 @@ title: "About"
 <ul class="news-list">
   <li>
     <span class="news-date">2026-12-24</span>
-    <span class="test"/span>
+    <span class="test"></span>
   </li>
 </ul>
 
