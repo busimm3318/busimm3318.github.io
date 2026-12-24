@@ -12,10 +12,10 @@ toc_label: "Sections"
 - **Inha University** — Aerospace Engineering / Mathematics
 
 ## Research Experience
-- **Research Lab (Prof. Jonghan Kim)**, Inha University
+- 
 
 ## Publications
-- Forthcoming — see [Publications]({{ '/publications/' | relative_url }}).
+- 
 
 ## Open-Source Projects
 - **[Markov-K-means](https://github.com/busimm3318/Markov-K-means)** — Early stopping for K-means via boundary label history ([PyPI](https://pypi.org/project/markov-kmeans/)).
