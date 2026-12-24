@@ -1,0 +1,15 @@
+{%- assign cite_id = "cite-" | append: page.date | date: "%Y%m%d" -%}
+{%- assign cite_key = site.author.name | default: "author" | slugify | append: "-" | append: page.date | date: "%Y" | append: "-" | append: page.title | slugify | truncate: 28, "" -%}
+<section class="cite-post-box" aria-label="Cite this post">
+  <div class="cite-post-header">
+    <span>Cite this post</span>
+    <button type="button" class="cite-copy-btn" onclick="copyBibFrom('{{ cite_id }}', this)">Copy BibTeX</button>
+  </div>
+  <pre id="{{ cite_id }}">@misc{ {{- cite_key -}},
+  author = { {{- site.author.name | default: site.name -}} },
+  title  = { {{- page.title -}} },
+  year   = { {{- page.date | date: "%Y" -}} },
+  month  = { {{- page.date | date: "%b" | downcase -}} },
+  url    = { {{- site.url }}{{ site.baseurl }}{{ page.url -}} }
+}</pre>
+</section>

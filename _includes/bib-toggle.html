@@ -1,0 +1,9 @@
+<div id="{{ include.id }}" class="bib-toggle-panel">
+  <div class="cite-post-box" style="margin-top: 0;">
+    <div class="cite-post-header">
+      <span>BibTeX</span>
+      <button type="button" class="cite-copy-btn" onclick="copyBibFrom('{{ include.id }}-code', this)">Copy BibTeX</button>
+    </div>
+    <pre id="{{ include.id }}-code">{{ include.bibtex | strip }}</pre>
+  </div>
+</div>

@@ -1,0 +1,247 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+search: false
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'air' }}";
+@import "minimal-mistakes";
+
+/* ==========================================================================
+   Academic Blog Extensions for Minimal Mistakes
+   - Theorem / Definition / Lemma / Proposition / Proof / Remark callouts
+   - Publication badges & expandable BibTeX blocks
+   - "Cite this post" box
+   - MathJax equation spacing & clean Korean/English typography
+   ========================================================================== */
+
+body {
+  word-break: keep-all;
+}
+
+.page__content p,
+.page__content li {
+  line-height: 1.75;
+}
+
+/* MathJax display equations */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.65rem 0;
+  margin: 1rem 0 !important;
+}
+
+/* Academic callout environments */
+.academic-box {
+  margin: 1.4rem 0;
+  padding: 0.9rem 1.15rem;
+  border-left: 4px solid #2f5d8a;
+  background-color: rgba(47, 93, 138, 0.05);
+  border-radius: 0 6px 6px 0;
+  font-size: 0.95em;
+}
+
+.academic-box > p:last-child {
+  margin-bottom: 0;
+}
+
+.academic-box .academic-box-title {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 700;
+  color: #1f3f60;
+}
+
+.academic-box.definition {
+  border-left-color: #0f766e;
+  background-color: rgba(15, 118, 110, 0.05);
+}
+.academic-box.definition .academic-box-title {
+  color: #0f5f59;
+}
+
+.academic-box.theorem,
+.academic-box.lemma,
+.academic-box.proposition {
+  border-left-color: #1d4ed8;
+  background-color: rgba(29, 78, 216, 0.045);
+}
+.academic-box.theorem .academic-box-title,
+.academic-box.lemma .academic-box-title,
+.academic-box.proposition .academic-box-title {
+  color: #1e40af;
+}
+
+.academic-box.remark {
+  border-left-color: #b45309;
+  background-color: rgba(180, 83, 9, 0.045);
+}
+.academic-box.remark .academic-box-title {
+  color: #92400e;
+}
+
+.academic-box.proof {
+  border-left: 2px solid #94a3b8;
+  background-color: transparent;
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+}
+.academic-box.proof .academic-box-title {
+  font-style: italic;
+  color: #475569;
+}
+.academic-box.proof::after {
+  content: "\25A1"; /* QED □ */
+  display: block;
+  text-align: right;
+  font-size: 1.05em;
+  color: #475569;
+  margin-top: 0.25rem;
+}
+
+/* Publication / Project entries */
+.pub-entry {
+  margin: 1.25rem 0;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.pub-entry:last-child {
+  border-bottom: none;
+}
+
+.pub-title {
+  font-weight: 700;
+  font-size: 1.02em;
+  margin-bottom: 0.2rem;
+}
+
+.pub-meta {
+  font-size: 0.88em;
+  color: #52606d;
+  margin-bottom: 0.45rem;
+}
+
+.pub-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+}
+
+.pub-badge {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.76em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  background: #f8fafc;
+  color: #334155 !important;
+  cursor: pointer;
+}
+
+.pub-badge:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+}
+
+.bib-toggle-panel {
+  display: none;
+  margin-top: 0.65rem;
+}
+
+.bib-toggle-panel.is-open {
+  display: block;
+}
+
+/* Cite this post box */
+.cite-post-box {
+  margin-top: 2.2rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #f8fafc;
+}
+
+.cite-post-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.85em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #475569;
+}
+
+.cite-copy-btn {
+  padding: 0.2rem 0.6rem;
+  font-size: 0.8em;
+  font-weight: 600;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #1e293b;
+  cursor: pointer;
+}
+
+.cite-copy-btn:hover {
+  background: #e2e8f0;
+}
+
+.cite-post-box pre {
+  margin: 0;
+  padding: 0.75rem;
+  font-size: 0.8em;
+  line-height: 1.5;
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+}
+
+/* News list on home page */
+.news-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0.75rem 0 1.5rem;
+}
+
+.news-list li {
+  display: flex;
+  gap: 1rem;
+  padding: 0.35rem 0;
+  font-size: 0.92em;
+}
+
+.news-date {
+  flex: 0 0 6.5rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.86em;
+  color: #64748b;
+}
+
+@media (max-width: 600px) {
+  .news-list li {
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+  .news-date {
+    flex: none;
+  }
+}
+
+/* Reference list */
+.references-list {
+  font-size: 0.88em;
+  line-height: 1.65;
+  color: #334155;
+}

@@ -1,0 +1,38 @@
+<!-- Academic Extensions: MathJax v3 (AMS Equation Numbering) + BibTeX helpers -->
+{% if page.math != false %}
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true,
+      tags: 'ams'
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+{% endif %}
+
+<script>
+  function toggleBib(id) {
+    var el = document.getElementById(id);
+    if (el) el.classList.toggle('is-open');
+  }
+
+  function copyBibFrom(id, btn) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var text = el.textContent.trim();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        if (!btn) return;
+        var prev = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(function () { btn.textContent = prev; }, 1500);
+      });
+    }
+  }
+</script>

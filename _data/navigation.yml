@@ -1,0 +1,14 @@
+# Top Navigation
+main:
+  - title: "About"
+    url: /
+  - title: "Projects"
+    url: /projects/
+  - title: "Notes"
+    url: /notes/
+  - title: "Publications"
+    url: /publications/
+  - title: "Categories"
+    url: /categories/
+  - title: "CV"
+    url: /cv/
