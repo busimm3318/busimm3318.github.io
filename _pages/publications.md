@@ -6,11 +6,11 @@ toc: true
 toc_label: "Contents"
 ---
 
-This page will archive future submitted manuscripts, preprints, and published papers with links to code, slides, and BibTeX citations.
+about
 
 ## Preprints & Manuscripts
 
-*No submitted papers yet — coming soon.*
+*test*
 
 ## Example Format
 
